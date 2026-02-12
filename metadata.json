@@ -1,0 +1,7 @@
+{
+  "name": "MANAS360 AI Customer Support",
+  "description": "An AI-first customer service platform featuring a multi-layered resolution pipeline with crisis detection, intent matching, and seamless human escalation, based on the MANAS360 technical specification.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
